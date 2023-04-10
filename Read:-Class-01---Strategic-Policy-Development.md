@@ -37,3 +37,5 @@ Let's head up the pyramid to the Level 2 SOC2 report, like having a security gua
 At the pinnacle of the pyramid lies the Level 3 SOC2 report, akin to a highly proficient bunch of security experts vigilantly safeguarding the premises - scrutinizing identifications, fortifying safety protocols and performing routine appraisals to detect and resolve any vulnerabilities.  
 
 In essence, ascending the SOC2 Pyramid correlates with increased security sophistication, much like a structure being fortified by progressively more adept security personnel.
+
+## Things I want to know more about
