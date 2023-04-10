@@ -30,12 +30,16 @@ In summary, these guidelines offer a complete structure for assessing a company'
 
 ## How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
 
-Imagine a pyramid. This pyramid, appropriately named the SOC2 Pyramid, is like a towering guardian of security levels. The bottom layer, Level 1 SOC2 report, is akin to a security guard stationed at a building entrance. Their job is to meticulously verify identification and prevent unauthorized access. 
+![https://assets-global.website-files.com/62eaa77c92c2c1d0609047ee/6320878c72b67644b92d8d7c_documentation-framework-guide.png](https://assets-global.website-files.com/62eaa77c92c2c1d0609047ee/6320878c72b67644b92d8d7c_documentation-framework-guide.png)
 
-Let's head up the pyramid to the Level 2 SOC2 report, like having a security guard with an upgraded badge and more training. Their job is to not only verify IDs but also ensure the building's safety and security from all types of harm. Additionally, they maintain a vigilant watch on the interior to guarantee everything is functioning correctly.
+The SOC2 Pyramid is an intricate model crafted to help companies grasp the process of attaining SOC2 compliance. This compliance set includes a string of protocols to ensure a company's data security, as well as its adherence to policies and procedures that maintain the highest level of protection.
 
-At the pinnacle of the pyramid lies the Level 3 SOC2 report, akin to a highly proficient bunch of security experts vigilantly safeguarding the premises - scrutinizing identifications, fortifying safety protocols and performing routine appraisals to detect and resolve any vulnerabilities.  
+The pyramid comprises three tiers, with the initial one containing policies identical to the protective moats around the castle. To support its data security strategy, the company enforces a plethora of measures such as the use of long and complex passwords for employee logins in line with its policy. 
 
-In essence, ascending the SOC2 Pyramid correlates with increased security sophistication, much like a structure being fortified by progressively more adept security personnel.
+Following certain rules, a company has specific steps they follow called procedures. Take resetting passwords for example, the company would need to verify a user's identity before changing the password, which is one of their procedures. This is the second level of the process.
+
+The company's adherence to its policies and procedures is demonstrated by proof, the third level. Security logs and reports are some examples of documentation that indicate the company's regular security threat monitoring efforts.
+
+SOC2 audits require businesses to have the proper policies, procedures, and evidence to maintain compliance. Thus, it's crucial to comprehend the SOC2 Pyramid to prepare accordingly.
 
 ## Things I want to know more about
