@@ -29,3 +29,11 @@ The SOC2 Trust Principles are a set of criteria used to evaluate the effectivene
 In summary, these guidelines offer a complete structure for assessing a company's measures and systems concerning security, availability, processing integrity, confidentiality, and privacy. As a result, they assist in guaranteeing a company's fulfilment of its responsibilities to safeguard the data and information it possesses.
 
 ## How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
+
+Imagine a pyramid. This pyramid, appropriately named the SOC2 Pyramid, is like a towering guardian of security levels. The bottom layer, Level 1 SOC2 report, is akin to a security guard stationed at a building entrance. Their job is to meticulously verify identification and prevent unauthorized access. 
+
+Let's head up the pyramid to the Level 2 SOC2 report, like having a security guard with an upgraded badge and more training. Their job is to not only verify IDs but also ensure the building's safety and security from all types of harm. Additionally, they maintain a vigilant watch on the interior to guarantee everything is functioning correctly.
+
+At the pinnacle of the pyramid lies the Level 3 SOC2 report, akin to a highly proficient bunch of security experts vigilantly safeguarding the premises - scrutinizing identifications, fortifying safety protocols and performing routine appraisals to detect and resolve any vulnerabilities.  
+
+In essence, ascending the SOC2 Pyramid correlates with increased security sophistication, much like a structure being fortified by progressively more adept security personnel.
