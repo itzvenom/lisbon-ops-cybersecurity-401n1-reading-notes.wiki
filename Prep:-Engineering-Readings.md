@@ -7,3 +7,5 @@ As an IT Professional I believe I can bring a unique perspective and approach to
 1. **Take a break:** Sometimes stepping away from the problem and coming back with fresh eyes can help you see things from a new perspective. I know that from my brother who is a Full Stack Developer and has these moments too. Next day he realizes how easy it was to solve the issue.
 1. **Collaborate with others:** Asking for help and surrounding yourself of people that know more than you will always be useful  to “un-stick” myself out of these situations.
 1. **Break it down:** Buying a rubber duck and explaining the code to it by breaking it down in small pieces and saying it out loud can make wonders, it was amazing when it happened to me the first time.
+
+## Things I want to know more about
