@@ -12,6 +12,15 @@ The Linux directory system is crucial for navigating and manipulating files and 
 
 Linux operates under the principle that everything is a file, including directories, processes, sockets and pipes. The Linux file system does not differentiate between a file and a directory, with the latter being a file containing the names of other files. Unlike other operating systems, Linux is extensionless, case-sensitive and allows spaces in file names. Additionally, Linux includes hidden files and directories, marked with a dot at the beginning of the name, which is not displayed in regular listings.
 
+Important Code Snippet I Always Forget:
+
+Escape Characters
+Another method is to use what is called an escape character, which is a backslash ( \ ). What the backslash does is escape (or nullify) the special meaning of the next character.
+
+`cd Holiday\ Photos`
+`pwd`
+`/home/ryan/Documents/Holiday Photos`
+
 
 ## [Manual Pages](https://ryanstutorials.net/linuxtutorial/manual.php) - Learn how to make the most of the Linux commands you are learning.
 
