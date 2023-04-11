@@ -1,4 +1,3 @@
-# Prep: Practice in the Terminal
 
 ## [The Command Line](https://ryanstutorials.net/linuxtutorial/commandline.php) - What is it, how does it work and how do I get to one.
 
