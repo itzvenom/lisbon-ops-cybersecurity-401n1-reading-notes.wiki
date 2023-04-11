@@ -1,3 +1,4 @@
+#Quick summary of Ryan's Linux Tutorials @ [https://ryanstutorials.net/linuxtutorial/](https://ryanstutorials.net/linuxtutorial/)
 
 ## [The Command Line](https://ryanstutorials.net/linuxtutorial/commandline.php) - What is it, how does it work and how do I get to one.
 
