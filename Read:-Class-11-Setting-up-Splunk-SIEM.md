@@ -10,6 +10,8 @@ Some of the main functions of a SIEM system include:
 - Reporting and dashboards - Providing real-time and historical reports on system activity, alerts and threats
 - Compliance monitoring - Monitoring activity for compliance with internal policies and external regulations
 
+![https://www.logpoint.com/wp-content/uploads/2020/08/solving-security-management-challenges.png](https://www.logpoint.com/wp-content/uploads/2020/08/solving-security-management-challenges.png)
+
 ## What is Splunk?
 
 Splunk's platform collects and indexes data from a wide range of sources such as applications, servers, networks, endpoints, cloud APIs and security tools. It then processes this data using machine learning, correlation techniques and customized rules/searches to provide insights into security threats, operational issues, and business performance.
