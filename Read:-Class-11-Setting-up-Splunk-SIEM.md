@@ -11,6 +11,7 @@ Some of the main functions of a SIEM system include:
 - Compliance monitoring - Monitoring activity for compliance with internal policies and external regulations
 
 ![https://www.logpoint.com/wp-content/uploads/2020/08/solving-security-management-challenges.png](https://www.logpoint.com/wp-content/uploads/2020/08/solving-security-management-challenges.png)
+_Source: https://www.logpoint.com/_
 
 ## What is Splunk?
 
