@@ -28,9 +28,9 @@ Management - Above the analysts are various levels of management who oversee ope
 
 Shared Responsibilities:
 
--Triaging and assigning incidents/tickets
+- Triaging and assigning incidents/tickets
 
--Providing reports and metrics on productivity, uptime, and performance
+- Providing reports and metrics on productivity, uptime, and performance
 
 - Identifying root causes of recurring issues
 
