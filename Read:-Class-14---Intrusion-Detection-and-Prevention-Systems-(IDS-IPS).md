@@ -2,8 +2,8 @@
 
 ## List 2 differences between firewalls and an IDS?
 
-![https://www.paloaltonetworks.com/content/dam/pan/en_US/images/cyberpedia/what-is-an-ids.png?imwidth=480](https://www.paloaltonetworks.com/content/dam/pan/en_US/images/cyberpedia/what-is-an-ids.png?imwidth=480)
-_Source:Paloaltonetworks.com_
+![https://media.geeksforgeeks.org/wp-content/uploads/20220630185949/NIDS.png](https://media.geeksforgeeks.org/wp-content/uploads/20220630185949/NIDS.png)
+_Source:geeksforgeeks.com_
 
 Firewalls focus on blocking malicious traffic while an IDS focuses on detecting potential threats and notifying administrators.
 "While a firewall is there to keep out malicious attacks, an IDS is there to detect whether someone or something is trying up to suspicious or nefarious activity."
