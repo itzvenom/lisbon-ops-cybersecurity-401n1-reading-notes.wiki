@@ -1,4 +1,4 @@
-**Article Analysed: ** [The Pros and Cons of Network Intrusion Detection Systems](https://blog.rapid7.com/2017/01/11/the-pros-cons-of-intrusion-detection-systems/)
+**Article Analysed:** [The Pros and Cons of Network Intrusion Detection Systems](https://blog.rapid7.com/2017/01/11/the-pros-cons-of-intrusion-detection-systems/)
 
 ## List 2 differences between firewalls and an IDS?
 
