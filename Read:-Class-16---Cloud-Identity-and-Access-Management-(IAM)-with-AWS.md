@@ -4,13 +4,13 @@
 
 The attacker used the following three AWS CLI commands:
 
-- http://169.254.169.254/iam/security-credentials/*****-WAF-Role
+- http://169.254.169.254/iam/security-credentials/*****-WAF-Role -
 This API call was used to get the temporary credentials for the compromised IAM role, which then enabled access to the S3 buckets.
 
-- aws s3 ls
+- aws s3 ls -
 This command was used to list all the S3 buckets that the compromised IAM role had access to.
 
-- aws s3 sync s3://somebucket
+- aws s3 sync s3://somebucket -
 This command was used to download all the contents from one of the accessible S3 buckets.
 
 ## What misconfiguration of AWS components allowed the attacker to access sensitive data?
