@@ -1,6 +1,4 @@
-# **This reading is based on following article:**
-
-[Lessons Learned from the Capital One Data Breach (PDF)](https://www.zscaler.com/resources/white-papers/capital-one-data-breach.pdf)
+# **This reading is based on following article: [Lessons Learned from the Capital One Data Breach (PDF)](https://www.zscaler.com/resources/white-papers/capital-one-data-breach.pdf)**
 
 ## What were the three commands used for the attack?
 
