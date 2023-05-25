@@ -14,9 +14,6 @@ In a VPC, each tier resides in a dedicated subnet with a unique, secure IP range
 
 ## Describe the differences between a VPC and a VPN to someone you know from your previous job.
 
-![https://tudip.com/wp-content/uploads/2021/04/Difference_between_VPC_Peering_and_VPN_01.png](https://tudip.com/wp-content/uploads/2021/04/Difference_between_VPC_Peering_and_VPN_01.png)
-_Source: tudip.com_
-
 A VPC is like a virtual private network inside a public cloud, like Amazon Web Services. You create a VPC within AWS, and it acts as a virtual datacenter where you can launch AWS resources like EC2 instances, databases, etc. Your VPC has its own IP address range that is separate from the public internet and other VPCs. This allows you to have a private, isolated network environment within the AWS cloud.
 
 On the other hand, a VPN stands for Virtual Private Network. It creates an encrypted tunnel between two networks, allowing them to securely communicate and operate as if they were on the same private network. One common use of a VPN is to connect your company's internal network to a remote office or an employee's home network, so that remote employees can access the company network securely.
