@@ -1,4 +1,4 @@
-# Article used: [What is a virtual private cloud (VPC)?](https://www.ibm.com/cloud/learn/vpc)
+# Article Analysis - [What is a virtual private cloud (VPC)?](https://www.ibm.com/cloud/learn/vpc)
 
 ## What are some of the key features of the VPC model?
 
