@@ -1,4 +1,5 @@
 ![https://www.bluematador.com/hs-fs/hubfs/blog/new/How-Amazon-CloudWatch-Works.png?width=604&name=How-Amazon-CloudWatch-Works.png](https://www.bluematador.com/hs-fs/hubfs/blog/new/How-Amazon-CloudWatch-Works.png?width=604&name=How-Amazon-CloudWatch-Works.png)
+
 _Source: bluematador.com_
 
 ## Explain CloudWatch Events to a non-technical friend.
