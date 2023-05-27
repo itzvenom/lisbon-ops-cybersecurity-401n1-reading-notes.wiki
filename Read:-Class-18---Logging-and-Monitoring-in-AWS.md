@@ -4,7 +4,7 @@ _Source: bluematador.com_
 
 ## Explain CloudWatch Events to a non-technical friend.
 
-CloudWatch events are like birthdays from your friends that you insert into a calendar so you can keep track of it.
+CloudWatch events are like friends' birthdays that you take note into a calendar so you can keep track.
 It allows you to setup "triggers" based on events that happen in your AWS environment. For example, when a new EC2 instance launches, or an S3 bucket gets an object uploaded, a new IAM role etc. When those events happen, CloudWatch can trigger other actions like start a Lambda function, notify someone by email, change a resource's state, etc. It helps automate actions based on events in your AWS resources.
 
 ## What do CloudWatch Logs helps us achieve?
