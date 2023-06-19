@@ -1,7 +1,7 @@
 ## Based on the following articles:
 
-- https://www.toolbox.com/security/vulnerability-management/articles/cyber-threat-analyst-key-jobs-and-salary/
-- https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/tracking-detecting-and-thwarting-powershell-based-malware-and-attacks
+- [Cyber Threat Analyst: Key Job Skills and Expected Salary](https://www.toolbox.com/security/vulnerability-management/articles/cyber-threat-analyst-key-jobs-and-salary/)
+- [Tracking, Detecting, and Thwarting PowerShell-based Malware and Attacks](https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/tracking-detecting-and-thwarting-powershell-based-malware-and-attacks)
 
 ## You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?
 
