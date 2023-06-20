@@ -32,3 +32,9 @@ _clearlogs.exe -sec_ to clear the security logs. The utility deletes log entries
 - **Modify logs** - In some cases, hackers may strategically modify sensitive log entries related to their activities instead of deleting them, to maintain the log's integrity and avoid suspicion.
 
 - **Erase command history** - Hackers delete the shell command history (stored in .bash_history or Windows Command Prompt history) to remove records of the tampering commands they entered.
+
+## Things I want to know more about
+
+- What indicators and behaviours can be monitored to detect log tampering?
+- What defensive controls can mitigate the risk of log tampering?
+- How can organizations detect these tampering attempts?
