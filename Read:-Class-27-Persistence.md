@@ -24,7 +24,7 @@ One of the primary advantages of PowerShell Empire is its use of encryption for 
 
 - **Agent:** The PowerShell code running on the compromised system that maintains a connection back to the listener.
 
-Modules: Specific capabilities within Empire that the agent can execute, like credential harvesting, privilege escalation, and keylogging. Modules fall into the actions on objectives stage of the kill chain.
+- **Modules:** Specific capabilities within Empire that the agent can execute, like credential harvesting, privilege escalation, and keylogging. Modules fall into the actions on objectives stage of the kill chain.
 
 ## Things I want to know more about
 
