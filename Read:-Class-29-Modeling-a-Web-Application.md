@@ -52,13 +52,17 @@ I would say threat modeling will help us:
 ## Things I want to know more about
 
 **- Formal vs informal threat modeling approaches.**
+
 When is a formal method like STRIDE most useful?
 
 **- Integrating threat modeling outputs into the development lifecycle.**
+
 How can threats and countermeasures be communicated to developers effectively?
 
 **- Automating some aspects of threat modeling.**
+
 What tools exist and how can they supplement a manual process?
 
 **- Combining threat modeling with other security activities like formal risk assessment, penetration testing and security requirements engineering.**
+
 How do they complement each other?
