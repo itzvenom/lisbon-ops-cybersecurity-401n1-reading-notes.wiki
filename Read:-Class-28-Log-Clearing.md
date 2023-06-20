@@ -1,4 +1,4 @@
-## Based on following articles: 
+## Based on the following articles: 
 
 - **[Ethical hacking: Log tampering 101](https://resources.infosecinstitute.com/topic/ethical-hacking-log-tampering-101/)**
 
