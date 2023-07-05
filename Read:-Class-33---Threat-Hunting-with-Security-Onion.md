@@ -1,6 +1,6 @@
 ## Based on the following articles:
 
-[https://www.activecountermeasures.com/what-is-threat-hunting-and-why-is-it-so-important-video-blog/](https://www.activecountermeasures.com/what-is-threat-hunting-and-why-is-it-so-important-video-blog/)
+[What Is Threat Hunting and Why Is It so Important? – Video Blog](https://www.activecountermeasures.com/what-is-threat-hunting-and-why-is-it-so-important-video-blog/)
 
 ## How are Threat Hunting and Pentesting different?
 
