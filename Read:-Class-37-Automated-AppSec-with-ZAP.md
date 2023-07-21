@@ -25,3 +25,5 @@ The AJAX spider - It explores by invoking browsers to follow JavaScript generate
 The traditional spider is best suited for traditional web applications that generate links in HTML. The AJAX spider works better for AJAX web applications that generate links using JavaScript.
 
 ## Things I want to know more about
+
+I would like to know more about other database vulnerabilities - SQL injection is just one type of database attack. I would like to expand my knowledge to cover other common vulnerabilities like XXE injection, NoSQL injection, blind SQL injection, etc.
